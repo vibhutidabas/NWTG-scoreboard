@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiz Show Setup</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1 class="title">Quiz Show Setup</h1>
+        <p class="subtitle">Enter contestant names to start scoring.</p>
+      </header>
+
+      <section class="panel">
+        <form id="setupForm" class="form">
+          <div class="grid">
+            <label class="field">
+              <span class="fieldLabel">Red contestant</span>
+              <input id="nameRed" name="nameRed" class="input" type="text" autocomplete="off" placeholder="e.g., Alex" required />
+            </label>
+
+            <label class="field">
+              <span class="fieldLabel">Yellow contestant</span>
+              <input id="nameYellow" name="nameYellow" class="input" type="text" autocomplete="off" placeholder="e.g., Sam" required />
+            </label>
+
+            <label class="field">
+              <span class="fieldLabel">Blue contestant</span>
+              <input id="nameBlue" name="nameBlue" class="input" type="text" autocomplete="off" placeholder="e.g., Jamie" required />
+            </label>
+          </div>
+
+          <div class="row">
+            <button class="button primary" type="submit">Go to scoreboard</button>
+            <button id="clearAll" class="button ghost" type="button" title="Clears names and scores">
+              Reset
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <p class="fineprint">
+          Scoring rules: <strong>+10</strong> correct answer, <strong>+20</strong> audience laugh.
+        </p>
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+    <script>
+      window.QuizShow?.initSetupPage?.();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiz Show Scoreboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <div class="headerRow">
+          <div>
+            <h1 class="title">Scoreboard</h1>
+            <p class="subtitle">Click to add points. Use custom to add or subtract.</p>
+          </div>
+          <div class="headerActions">
+            <a class="button ghost" href="index.html">Change names</a>
+            <button id="resetScores" class="button ghost" type="button">Reset scores</button>
+          </div>
+        </div>
+      </header>
+
+      <section id="cards" class="cards" aria-label="Contestant scoring cards"></section>
+
+      <footer class="footer">
+        <p class="fineprint">
+          Tip: Custom box accepts negative numbers too (e.g. <code>-15</code>).
+        </p>
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+    <script>
+      window.QuizShow?.initScoreboardPage?.();
+    </script>
+  </body>
+</html>
